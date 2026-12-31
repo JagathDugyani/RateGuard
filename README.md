@@ -83,3 +83,10 @@ This prototype keeps rate-limiter state in process memory and uses SQLite. A pro
 Watch the RateGuard demo:
 
 [▶️ Watch RateGuard Demo](https://youtu.be/50a1CY4oF1g)
+
+
+## Project Documentation
+
+📄 [View RateGuard Final Project Report](docs/RateGuard_Final_Project_Report.pdf)
+
+🎥 [Watch RateGuard Demo](https://youtu.be/50a1CY4oF1g)
