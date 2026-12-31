@@ -78,12 +78,6 @@ The adaptive controller uses smoothed CPU, memory, queue, latency, throughput an
 ## Limitations
 This prototype keeps rate-limiter state in process memory and uses SQLite. A production deployment should use Redis for distributed state, a durable metrics store, authentication/authorization for administrative APIs, and multiple gateway workers with shared coordination.
 
-## Demo Video
-
-Watch the RateGuard demo:
-
-[▶️ Watch RateGuard Demo](https://youtu.be/50a1CY4oF1g)
-
 
 ## Project Documentation
 
